@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+textarea, input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 14px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: #45a049;
+}
+
+pre {
+  background: #f0f0f0;
+  padding: 12px;
+  border-radius: 6px;
+}
+.expense-item {
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.expense-item button:hover {
+    background-color: #c0392b;
+}
+
+.expense-item button {
+    margin-top: 5px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Category color coding */
+.food {
+    border-left: 6px solid #2ecc71; /* green */
+}
+
+.travel {
+    border-left: 6px solid #3498db; /* blue */
+}
+
+.shopping {
+    border-left: 6px solid #9b59b6; /* purple */
+}
+
+.maintenance {
+    border-left: 6px solid #f39c12; /* orange */
+}
+
+.other {
+    border-left: 6px solid #7f8c8d; /* gray */
+}
+
+.summary {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.summary .card {
+    flex: 1;
+    background: #f4f6f8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.summary .card h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+.summary .card p {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+

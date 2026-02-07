@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Smart Expense Tracker</h1>
+
+        <textarea id="expenseText" placeholder="Enter expense..."></textarea>
+
+        <br>
+
+        <button id="submitBtn" type="button">Submit</button>
+
+        <button id="voiceBtn">🎤 Speak Expense</button>
+
+        <br><br>
+
+        <input type="file" id="imageInput">
+        <button id="imageBtn">Upload Receipt</button>
+
+        <h2>Output</h2>
+        <pre id="output"></pre>
+        
+        
+
+        <h3>Summary</h3>
+<div class="summary">
+
+    <div class="card">
+        <h4>Total Spent</h4>
+        <p id="totalSpent">₹0</p>
+    </div>
+
+    <div class="card">
+        <h4>Today's Spent</h4>
+        <p id="todaySpent">₹0</p>
+    </div>
+
+</div>
+
+
+
+
+        <h3>Expense History</h3>
+    <div id="history"></div>
+    <h3>Category-wise Total</h3>
+<div id="categorySummary"></div>
+
+
+    </div>
+
+    <!-- Libraries FIRST -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+
+    <!-- Your JS LAST -->
+    <script src="script.js"></script>
+
+</body>
+</html>
