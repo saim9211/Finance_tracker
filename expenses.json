@@ -1,0 +1,443 @@
+[
+  {
+    "amount": 250,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "Lunch at cafe for",
+    "id": "1770580110291wowmttbsn",
+    "createdAt": "2026-02-08T19:48:30.291Z",
+    "source": "text"
+  },
+  {
+    "amount": 150,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "Uber ride to office for",
+    "id": "17705801168028gwxnjkpj",
+    "createdAt": "2026-02-08T19:48:36.802Z",
+    "source": "text"
+  },
+  {
+    "amount": 6700,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "had shopping of",
+    "id": "1770580266476pzf5k46cn",
+    "createdAt": "2026-02-08T19:51:06.476Z",
+    "source": "text"
+  },
+  {
+    "amount": 120,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "Took auto to office for",
+    "id": "1770580492805jxb6ijqgc",
+    "createdAt": "2026-02-08T19:54:52.805Z",
+    "source": "voice"
+  },
+  {
+    "amount": 120,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "Took auto to office for",
+    "id": "1770580542910fb5qsz0r8",
+    "createdAt": "2026-02-08T19:55:42.910Z",
+    "source": "voice"
+  },
+  {
+    "amount": 800,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "Bought new shirt from mall for",
+    "id": "1770580548990luyy0sn96",
+    "createdAt": "2026-02-08T19:55:48.990Z",
+    "source": "voice"
+  },
+  {
+    "amount": 560,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "i had strawberry of",
+    "id": "1770580701452h9k72ar76",
+    "createdAt": "2026-02-08T19:58:21.452Z",
+    "source": "text"
+  },
+  {
+    "amount": 76120,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had lunch of",
+    "id": "17705808439302yq5lguec",
+    "createdAt": "2026-02-08T20:00:43.930Z",
+    "source": "text"
+  },
+  {
+    "amount": 760,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the coffee",
+    "id": "1770581562925d1r1hl442",
+    "createdAt": "2026-02-08T20:12:42.926Z",
+    "source": "text"
+  },
+  {
+    "amount": 100,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had food of",
+    "id": "1770581602484mbh0tsasb",
+    "createdAt": "2026-02-08T20:13:22.484Z",
+    "source": "text"
+  },
+  {
+    "amount": 400,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had food of",
+    "id": "1770581643950ktp4isuw2",
+    "createdAt": "2026-02-08T20:14:03.950Z",
+    "source": "text"
+  },
+  {
+    "amount": 890,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "i had the apple",
+    "id": "1770581926253v3d166ma8",
+    "createdAt": "2026-02-08T20:18:46.254Z",
+    "source": "text"
+  },
+  {
+    "amount": 300,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "i had resturant luch",
+    "id": "1770581955042k9cqvxslg",
+    "createdAt": "2026-02-08T20:19:15.042Z",
+    "source": "text"
+  },
+  {
+    "amount": 200,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had buy",
+    "id": "17705820363251y0o75upr",
+    "createdAt": "2026-02-08T20:20:36.325Z",
+    "source": "text"
+  },
+  {
+    "amount": 690,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the dinner of",
+    "id": "1770582302936xm8n11t2s",
+    "createdAt": "2026-02-08T20:25:02.937Z",
+    "source": "text"
+  },
+  {
+    "amount": 4500,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "i travel to mumbai in",
+    "id": "17705823256958uhppyhu4",
+    "createdAt": "2026-02-08T20:25:25.695Z",
+    "source": "text"
+  },
+  {
+    "amount": 450,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "i has the apple",
+    "id": "1770582425155f9xdlb8sl",
+    "createdAt": "2026-02-08T20:27:05.155Z",
+    "source": "text"
+  },
+  {
+    "amount": 6000,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "i had the",
+    "id": "1770590891571e776vlsma",
+    "createdAt": "2026-02-08T22:48:11.572Z",
+    "source": "text"
+  },
+  {
+    "amount": 5000,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "travel from mumbai to delhi in",
+    "id": "17705909256022rxl3h82e",
+    "createdAt": "2026-02-08T22:48:45.602Z",
+    "source": "text"
+  },
+  {
+    "amount": 100,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had buy coffee in",
+    "id": "17705909393562fph31he0",
+    "createdAt": "2026-02-08T22:48:59.356Z",
+    "source": "text"
+  },
+  {
+    "amount": 100,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had shopping of",
+    "id": "1770590951966sn4y77g2k",
+    "createdAt": "2026-02-08T22:49:11.966Z",
+    "source": "text"
+  },
+  {
+    "amount": 192.16,
+    "category": "other",
+    "date": "2026-02-08",
+    "description": "Connected to the server at",
+    "id": "17705911324819suyb5bch",
+    "createdAt": "2026-02-08T22:52:12.481Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the cup of tea",
+    "id": "1770591255882n2gzk256w",
+    "createdAt": "2026-02-08T22:54:15.883Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had a shopping",
+    "id": "177059125588386uuklmgo",
+    "createdAt": "2026-02-08T22:54:15.883Z",
+    "source": "text"
+  },
+  {
+    "amount": 1200000,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "i had to travel from Mumbai to delhi in",
+    "id": "1770591255883degxe3gdn",
+    "createdAt": "2026-02-08T22:54:15.883Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the cup of tea",
+    "id": "1770591795522w3w1p54xe",
+    "createdAt": "2026-02-08T23:03:15.523Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had a shopping",
+    "id": "1770591795523i0oeu5eh3",
+    "createdAt": "2026-02-08T23:03:15.523Z",
+    "source": "text"
+  },
+  {
+    "amount": 1200000,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "i had to travel from Mumbai to delhi in",
+    "id": "1770591795523lac2d3jpa",
+    "createdAt": "2026-02-08T23:03:15.523Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the cup of tea",
+    "id": "1770591852542sre3fl8xs",
+    "createdAt": "2026-02-08T23:04:12.543Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had a shopping",
+    "id": "1770591852543sb1na6963",
+    "createdAt": "2026-02-08T23:04:12.543Z",
+    "source": "text"
+  },
+  {
+    "amount": 250,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "Lunch at Cafe",
+    "id": "1770593913625qjwi81qze",
+    "createdAt": "2026-02-08T23:38:33.625Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-08",
+    "description": "i had the cup of tea",
+    "id": "177059400295727jqkem0h",
+    "createdAt": "2026-02-08T23:40:02.957Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "i had a shopping",
+    "id": "1770594002957c6rr55yjf",
+    "createdAt": "2026-02-08T23:40:02.957Z",
+    "source": "text"
+  },
+  {
+    "amount": 1200000,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "i had to travel from Mumbai to delhi in",
+    "id": "17705940029577axm7yvkz",
+    "createdAt": "2026-02-08T23:40:02.957Z",
+    "source": "text"
+  },
+  {
+    "amount": 5000000,
+    "category": "travel",
+    "date": "2026-02-08",
+    "description": "i had the travel to london in",
+    "id": "1770595034263vzpmxdzx6",
+    "createdAt": "2026-02-08T23:57:14.263Z",
+    "source": "text"
+  },
+  {
+    "amount": 5600000,
+    "category": "shopping",
+    "date": "2026-02-08",
+    "description": "shopping on levai",
+    "id": "1770595148861eoieqzauv",
+    "createdAt": "2026-02-08T23:59:08.862Z",
+    "source": "text"
+  },
+  {
+    "amount": 50,
+    "category": "other",
+    "date": "2026-02-09",
+    "description": "i had pencil of",
+    "id": "1770595459781cixpidokf",
+    "createdAt": "2026-02-09T00:04:19.781Z",
+    "source": "text"
+  },
+  {
+    "amount": 978,
+    "category": "food",
+    "date": "2026-02-09",
+    "description": "i had dinner at hotel at",
+    "id": "1770596226131cwxixa2fr",
+    "createdAt": "2026-02-09T00:17:06.131Z",
+    "source": "text"
+  },
+  {
+    "amount": 780,
+    "category": "food",
+    "date": "2026-02-09",
+    "description": "i had the cup of coffee with cake at",
+    "id": "17705963595606ypzh6z28",
+    "createdAt": "2026-02-09T00:19:19.560Z",
+    "source": "text"
+  },
+  {
+    "amount": 450,
+    "category": "food",
+    "date": "2026-02-09",
+    "description": "i had the cup of tea",
+    "id": "17705966465994so8ghalu",
+    "createdAt": "2026-02-09T00:24:06.599Z",
+    "source": "text"
+  },
+  {
+    "amount": 750000,
+    "category": "shopping",
+    "date": "2026-02-09",
+    "description": "my laptop shopping cost",
+    "id": "17706020725860oyvps25j",
+    "createdAt": "2026-02-09T01:54:32.587Z",
+    "source": "text"
+  },
+  {
+    "amount": 100,
+    "category": "shopping",
+    "date": "2026-02-09",
+    "description": "shopping of",
+    "id": "1770602107607ibqthvlga",
+    "createdAt": "2026-02-09T01:55:07.608Z",
+    "source": "text"
+  },
+  {
+    "amount": 200,
+    "category": "shopping",
+    "date": "2026-02-09",
+    "description": "shopping",
+    "id": "17706021295464jzw1ryxb",
+    "createdAt": "2026-02-09T01:55:29.546Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-09",
+    "description": "i had the cup of tea",
+    "id": "1770602173964q5gtshngv",
+    "createdAt": "2026-02-09T01:56:13.965Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-09",
+    "description": "i had a shopping",
+    "id": "1770602173965o7czj8sbh",
+    "createdAt": "2026-02-09T01:56:13.965Z",
+    "source": "text"
+  },
+  {
+    "amount": 1200000,
+    "category": "travel",
+    "date": "2026-02-09",
+    "description": "i had to travel from Mumbai to delhi in",
+    "id": "1770602173965imijfa6xy",
+    "createdAt": "2026-02-09T01:56:13.965Z",
+    "source": "text"
+  },
+  {
+    "amount": 70,
+    "category": "food",
+    "date": "2026-02-09",
+    "description": "i had the cup of tea",
+    "id": "1770602211108vejmqre9p",
+    "createdAt": "2026-02-09T01:56:51.108Z",
+    "source": "text"
+  },
+  {
+    "amount": 5,
+    "category": "shopping",
+    "date": "2026-02-09",
+    "description": "i had a shopping",
+    "id": "17706022872273bhrkozf5",
+    "createdAt": "2026-02-09T01:58:07.227Z",
+    "source": "text"
+  },
+  {
+    "amount": 1200000,
+    "category": "travel",
+    "date": "2026-02-09",
+    "description": "i had to travel from Mumbai to delhi in",
+    "id": "17706022872273mpj3nhd9",
+    "createdAt": "2026-02-09T01:58:07.227Z",
+    "source": "text"
+  }
+]

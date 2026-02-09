@@ -2,64 +2,192 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Expense Tracker</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker - AI Powered</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
+    <div class="header">
+        <div class="container">
+            <div class="brand">
+                <div class="logo"><i class="fas fa-coins"></i></div>
+                <div>
+                    <h1>Smart Expense Tracker</h1>
+                    <p class="subtitle">AI-powered expense tracking — fast, smart, and clear</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="btn-primary" onclick="document.getElementById('expenseText').focus()">
+                    <i class="fas fa-plus-circle"></i>&nbsp;Add Expense
+                </button>
+            </div>
+        </div>
+    </div>
 
     <div class="container">
-        <h1>Smart Expense Tracker</h1>
+        <!-- Input Section -->
+        <div class="card input-section">
+            <h2><i class="fas fa-plus-circle"></i> Add New Expense</h2>
+            
+            <div class="input-methods">
+                <button class="method-btn active" onclick="switchMethod('text')">
+                    <i class="fas fa-keyboard"></i> Text
+                </button>
+                <button class="method-btn" onclick="switchMethod('voice')">
+                    <i class="fas fa-microphone"></i> Voice
+                </button>
+                <button class="method-btn" onclick="switchMethod('image')">
+                    <i class="fas fa-image"></i> Receipt
+                </button>
+            </div>
 
-        <textarea id="expenseText" placeholder="Enter expense..."></textarea>
+            <!-- Text Input -->
+            <div id="textMethod" class="input-method active">
+                <textarea id="expenseText" placeholder="Enter expense details...&#10;&#10;Examples:&#10;- Had lunch at Cafe Coffee Day for ₹250&#10;- Uber ride to office ₹150&#10;- Shopping at Big Bazaar ₹1200" rows="4"></textarea>
+                <button id="submitBtn" class="btn-primary">
+                    <i class="fas fa-paper-plane"></i> Add Expense
+                </button>
+            </div>
 
-        <br>
+            <!-- Voice Input -->
+            <div id="voiceMethod" class="input-method">
+                <div class="voice-info">
+                    <i class="fas fa-microphone fa-3x"></i>
+                    <p>Click the button below and speak your expense</p>
+                    <button id="voiceBtn" class="btn-primary">
+                        <i class="fas fa-microphone"></i> Start Recording (Quick STT)
+                    </button>
+                    <button id="recordBtn" class="btn-primary" style="margin-top:10px; background: linear-gradient(90deg,#22c55e,#10b981);">
+                        <i class="fas fa-circle"></i> Record & Upload Audio
+                    </button>
+                </div>
+            </div>
 
-        <button id="submitBtn" type="button">Submit</button>
+            <!-- Image Input -->
+            <div id="imageMethod" class="input-method">
+                <div class="image-upload">
+                    <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                    <div class="upload-area" onclick="document.getElementById('imageInput').click()">
+                        <i class="fas fa-cloud-upload-alt fa-3x"></i>
+                        <p>Click to upload receipt image</p>
+                        <p class="small-text">or drag and drop</p>
+                    </div>
+                    <button id="imageBtn" class="btn-primary" style="display: none;">
+                        <i class="fas fa-upload"></i> Process Receipt
+                    </button>
+                </div>
+            </div>
+        </div>
 
-        <button id="voiceBtn">🎤 Speak Expense</button>
+        <!-- Summary Cards -->
+        <div class="summary">
+            <div class="card summary-card">
+                <div class="card-icon food">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Food</h3>
+                    <p class="amount" id="foodTotal">₹0</p>
+                    <p class="percentage" id="foodPercent">0%</p>
+                </div>
+            </div>
 
-        <br><br>
+            <div class="card summary-card">
+                <div class="card-icon travel">
+                    <i class="fas fa-car"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Travel</h3>
+                    <p class="amount" id="travelTotal">₹0</p>
+                    <p class="percentage" id="travelPercent">0%</p>
+                </div>
+            </div>
 
-        <input type="file" id="imageInput">
-        <button id="imageBtn">Upload Receipt</button>
+            <div class="card summary-card">
+                <div class="card-icon shopping">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Shopping</h3>
+                    <p class="amount" id="shoppingTotal">₹0</p>
+                    <p class="percentage" id="shoppingPercent">0%</p>
+                </div>
+            </div>
+        </div>
 
-        <h2>Output</h2>
-        <pre id="output"></pre>
-        
-        
+        <!-- Budget Overview -->
+        <div class="card budget-overview">
+            <h2><i class="fas fa-chart-line"></i> Budget Overview</h2>
+            <div class="budget-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Total Spent</span>
+                    <span class="stat-value" id="totalSpent">₹0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Today's Spent</span>
+                    <span class="stat-value" id="todaySpent">₹0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Monthly Budget</span>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <span class="stat-value budget">₹50,000</span>
+                        <input type="number" id="budgetInput" placeholder="Set budget" min="1" style="width: 130px; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px;" title="Click to edit budget">
+                    </div>
+                </div>
+            </div>
+            <div class="budget-progress">
+                <div class="progress-label">
+                    <span>Budget Utilization</span>
+                    <span id="budgetPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
 
-        <h3>Summary</h3>
-<div class="summary">
+        <!-- AI Insights -->
+        <div class="card" id="insightsCard" style="display: none;">
+            <h2><i class="fas fa-brain"></i>Insights</h2>
+            <div id="insightsContent"></div>
+        </div>
 
-    <div class="card">
-        <h4>Total Spent</h4>
-        <p id="totalSpent">₹0</p>
+        <!-- Expense History -->
+        <div class="card">
+            <div class="card-header">
+                <h2><i class="fas fa-history"></i> Expense History</h2>
+                <div class="filter-controls">
+                    <select id="filterCategory" onchange="filterExpenses()">
+                        <option value="">All Categories</option>
+                        <option value="food">Food</option>
+                        <option value="travel">Travel</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <select id="filterDate" onchange="filterExpenses()">
+                        <option value="">All Time</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                </div>
+            </div>
+            <div id="history" class="history-container">
+                <p class="empty-state">No expenses yet. Start tracking your spending!</p>
+            </div>
+        </div>
     </div>
 
-    <div class="card">
-        <h4>Today's Spent</h4>
-        <p id="todaySpent">₹0</p>
+    <div class="footer">
+        <div class="container">
+            <p>Powered by <strong>Gemini AI</strong> | Smart Expense Tracker &copy; 2026</p>
+        </div>
     </div>
 
-</div>
-
-
-
-
-        <h3>Expense History</h3>
-    <div id="history"></div>
-    <h3>Category-wise Total</h3>
-<div id="categorySummary"></div>
-
-
-    </div>
-
-    <!-- Libraries FIRST -->
-    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
-
-    <!-- Your JS LAST -->
-    <script src="script.js"></script>
-
+    <script src='https://unpkg.com/axios/dist/axios.min.js'></script>
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js'></script>
+    <script src="Script.js"></script>
 </body>
 </html>
